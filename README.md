@@ -11,7 +11,7 @@ Clean Python package, unit tests, and reproducible notebooks built from M1 Stati
 
 2. **Ordinary Least Squares & Galton Regression Diagnostics (`mc_stats.regression`)**
    - Exact closed-form OLS estimation with unbiased variance estimation ($\hat{\sigma}^2 = \|\hat{\varepsilon}\|^2 / (n - \mathrm{rank}(X))$), hat-matrix leverage, and symmetric/compact quadratic interaction features.
-   - Empirical analysis on Francis Galton's 1886 family-height dataset (`data/Galton.txt`, $n=898$), testing no-intercept vs affine fits, forward/inverse slope identities, and Q–Q residual normality diagnostics.
+   - Empirical analysis on Francis Galton's 1886 family-height dataset (`data/Galton.txt`, $n=898$ adult children across 197 families), testing no-intercept vs affine fits, forward/inverse slope identities, and Q–Q residual normality diagnostics.
 
 3. **Hypothesis Testing Risk & $p$-Value Calibration (`mc_stats.hypothesis`)**
    - Power monotonicity of binomial tail tests $\theta \mapsto \mathbb{P}_\theta(S_n \ge c)$, normal-location Type-I vs Type-II error trade-offs ($\alpha$ vs $\beta$), and Monte Carlo verification of $p$-value uniformity under $H_0$ vs concentration under $H_1$.
